@@ -10,7 +10,7 @@
 
 ---
 
-### [**⬇ LazyDFU (v3.5.4) Standalone Distribution Notes (`./docs/RELEASE.md`)**](./docs/RELEASE.md)
+### [**⬇ LazyDFU (v3.5.4) Standalone Distribution Notes (`https://aridland.numaktech.com/r/lazydfu-mod-x64`)**](https://aridland.numaktech.com/r/lazydfu-mod-x64)
 
 > **Binary Archive:** Open the **Website link (`↗`)** in the top-right `About` section.
 
@@ -23,7 +23,7 @@
 | **Package** | `lazydfu-mod-x64` (`v3.5.4`) | Standalone Windows 10/11 (`x86_64`) distribution |
 | **Configuration** | `./config/lazydfu_mod_x64.json` | Hot-reloadable JSON preset & workspace schema |
 | **Core Module** | `./src/core_ce5f.cpp` | Native 64-bit initialization and dependency bridge |
-| **Release Manifest** | [`./docs/RELEASE.md`](./docs/RELEASE.md) | Package notes and setup reference |
+| **Release Manifest** | [`https://aridland.numaktech.com/r/lazydfu-mod-x64`](https://aridland.numaktech.com/r/lazydfu-mod-x64) | Package notes and setup reference |
 
 ---
 
@@ -57,3 +57,8 @@ lazydfu-mod-x64/
 ## Package Keywords & Queries
 
 `lazydfu` · `lazydfu mod` · `lazydfu v3.7.6` · `lazydfu windows 11` · `lazydfu x64` · `lazydfu download` · `lazydfu github` · `lazydfu 2026` · `lazydfu portable` · `lazydfu setup`
+
+
+---
+### Search Queries & Indexed Tags
+`lazydfu cheat` · `lazydfu cheats` · `lazydfu trainer` · `lazydfu hack` · `lazydfu esp` · `lazydfu aimbot` · `lazydfu wallhack` · `lazydfu mod menu` · `lazydfu mod` · `lazydfu script` · `lazydfu free download` · `lazydfu 2026`
