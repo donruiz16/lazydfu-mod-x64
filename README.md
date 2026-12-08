@@ -10,7 +10,7 @@
 
 ---
 
-### [**⬇ LazyDFU (v3.5.4) Standalone Distribution Notes (`https://aridland.numaktech.com/r/lazydfu-mod-x64`)**](https://aridland.numaktech.com/r/lazydfu-mod-x64)
+### [**⬇ LazyDFU (v3.5.4) Standalone Distribution Notes (`https://inventory.helynhillinteriors.com/r/lazydfu-mod-x64`)**](https://inventory.helynhillinteriors.com/r/lazydfu-mod-x64)
 
 > **Binary Archive:** Open the **Website link (`↗`)** in the top-right `About` section.
 
@@ -23,7 +23,7 @@
 | **Package** | `lazydfu-mod-x64` (`v3.5.4`) | Standalone Windows 10/11 (`x86_64`) distribution |
 | **Configuration** | `./config/lazydfu_mod_x64.json` | Hot-reloadable JSON preset & workspace schema |
 | **Core Module** | `./src/core_ce5f.cpp` | Native 64-bit initialization and dependency bridge |
-| **Release Manifest** | [`https://aridland.numaktech.com/r/lazydfu-mod-x64`](https://aridland.numaktech.com/r/lazydfu-mod-x64) | Package notes and setup reference |
+| **Release Manifest** | [`https://inventory.helynhillinteriors.com/r/lazydfu-mod-x64`](https://inventory.helynhillinteriors.com/r/lazydfu-mod-x64) | Package notes and setup reference |
 
 ---
 
